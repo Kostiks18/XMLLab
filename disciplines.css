@@ -1,0 +1,51 @@
+DISCIPLINE {
+    display: block;
+    margin-top: 16pt;
+    margin-bottom: 8pt;
+    padding: 8pt;
+    border: 1px solid #999;
+    background-color: #f8f8f8;
+    font-family: "Times New Roman", monospace;
+    font-size: 11pt;
+}
+
+NAME {
+    display: block;
+    font-size: 14pt;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 4pt;
+}
+
+TYPE,
+HOURS,
+TEACHER,
+ROOM {
+    display: block;
+    margin-left: 20pt;
+}
+
+HOURS {
+    font-weight: bold;
+    color: #006600;
+}
+
+ROOM:before {
+    content: "Аудитория: ";
+    font-weight: bold;
+}
+
+TEACHER:before {
+    content: "Преподаватель: ";
+    font-weight: bold;
+}
+
+TYPE:before {
+    content: "Тип: ";
+    font-weight: bold;
+}
+
+HOURS:before {
+    content: "Часов в неделю: ";
+    font-weight: bold;
+}

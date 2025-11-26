@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="disciplines.css"?>
+<DISCIPLINES>
+  <DISCIPLINE>
+    <NAME>Архитектура программных систем</NAME>
+    <TYPE>Лекция/Практика</TYPE>
+    <HOURS>8</HOURS>
+    <TEACHER>Тюгашев А.А.</TEACHER>
+    <ROOM>314</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Прикладное программирование на языке Python</NAME>
+    <TYPE>Лекция/Практика</TYPE>
+    <HOURS>8</HOURS>
+    <TEACHER>Тюрин Е.А.</TEACHER>
+    <ROOM>405</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Программирование микропроцессоров в технических системах</NAME>
+    <TYPE>Лекция/Лабораторная</TYPE>
+    <HOURS>8</HOURS>
+    <TEACHER>Мельников Е.В.</TEACHER>
+    <ROOM>411</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>CALS-технологии в современных реалиях</NAME>
+    <TYPE>Лекция/Лабораторная</TYPE>
+    <HOURS>6</HOURS>
+    <TEACHER>Мельников Е.В.</TEACHER>
+    <ROOM>405</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Элективные курсы по физической культуре и спорту</NAME>
+    <TYPE>Практика</TYPE>
+    <HOURS>6</HOURS>
+    <TEACHER>Сафин И.Т.</TEACHER>
+    <ROOM>Спортзал</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Методы и фреймворки анализа потоковых данных</NAME>
+    <TYPE>Лекция/Практика</TYPE>
+    <HOURS>6</HOURS>
+    <TEACHER>Ярославкина Е.Е.</TEACHER>
+    <ROOM>405</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Инфраструктура разработки ПО (DevOps инженер)</NAME>
+    <TYPE>Лекция/Лабораторная</TYPE>
+    <HOURS>8</HOURS>
+    <TEACHER>Фролов К.В.</TEACHER>
+    <ROOM>405</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Актуальные вопросы профессиональной деятельности и построение карьеры</NAME>
+    <TYPE>Практика</TYPE>
+    <HOURS>2</HOURS>
+    <TEACHER>-</TEACHER>
+    <ROOM>—</ROOM>
+
+  </DISCIPLINE>
+  <DISCIPLINE>
+    <NAME>Практико-ориентированный проект</NAME>
+    <TYPE>Практика</TYPE>
+    <HOURS>2</HOURS>
+    <TEACHER>Суслов А.В.</TEACHER>
+    <ROOM>—</ROOM>
+
+  </DISCIPLINE>
+</DISCIPLINES>
